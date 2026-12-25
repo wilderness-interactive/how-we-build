@@ -119,7 +119,7 @@ You can use that in any language, on anything, today. Before you check something
 4. **Checking.** Every check is a comparison, with a table of what to hold each kind of thing against.
 5. **Rust, all the way.** A type for every single thing, errors that say what went wrong, and the `Cargo.toml` settings that hold it all in place.
 6. **Which kind of thing is it?** A website turns into finished pages with nothing to break into. Something people sign in to gets a proper server, and all of section 7.
-7. **Security.** Leave out every door you don't need, then have your AI try to break into a copy on your own machine until it can't.
+7. **Security.** Leave out every door you don't need, then set an abliterated model on a copy on your own machine until it can't get in.
 8. **Errands.** Setting up a domain, filling in a long form, finding that one setting: your AI can do it in your own browser, with Causeway.
 9. **The setup.** Which model to use, how much effort to give it, and a sound for when it's done.
 
